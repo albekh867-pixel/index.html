@@ -1,0 +1,65 @@
+Главная страница CodePen
+код айти
+Альбек Х.
+Любовь
+
+Сохранять
+
+
+Настройки
+
+
+
+Меню пользователя
+HTML
+0 несохраненных изменений
+
+Параметры HTML
+172
+            stars.forEach(star => {
+173
+                star.update();
+174
+                star.draw();
+175
+            });
+176
+​
+177
+            requestAnimationFrame(animate);
+178
+        }
+179
+​
+180
+        animate();
+181
+    </script>
+182
+</body>
+183
+</html>
+184
+​
+CSS
+
+Параметры CSS
+1
+body {
+2
+  font-family: system-ui;
+3
+  background: #f06d06;
+4
+  color: white;
+5
+  text-align: center;
+6
+}
+JS
+
+Параметры JavaScript
+1
+document.getElementsByTagName("h1")[0].style.fontSize = "6vw";
+!
+
